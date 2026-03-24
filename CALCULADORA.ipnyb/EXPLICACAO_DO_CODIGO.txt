@@ -1,0 +1,28 @@
+Esse código é uma calculadora simples feita em Python. Vou explicar cada parte:
+
+Funções matemáticas:
+
+soma(a, b): recebe dois números e retorna a soma deles.
+subtracao(a, b): retorna a diferença entre os dois números.
+multiplicacao(a, b): retorna o produto dos números.
+divisao(a, b): verifica se o segundo número é zero. Se for, retorna uma mensagem de erro. Caso contrário, faz a divisão normalmente.
+
+Função principal (calculadora):
+
+Exibe um menu com as 4 operações disponíveis.
+Usa input() para o usuário escolher qual operação deseja fazer.
+Solicita dois números ao usuário.
+O bloco try/except serve para evitar erro caso o usuário digite algo que não seja número. Se isso acontecer, o programa mostra “Entrada inválida” e encerra a execução da função.
+
+Estrutura de decisão:
+
+O programa verifica qual opção foi escolhida:
+'1' chama a função de soma
+'2' chama subtração
+'3' chama multiplicação
+'4' chama divisão
+Se o usuário digitar algo diferente, aparece “Opção inválida”.
+
+Execução do programa:
+
+if __name__ == "__main__": garante que a função calculadora() só será executada quando o arquivo for rodado diretamente, e não quando for importado em outro código.
